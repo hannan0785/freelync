@@ -219,12 +219,13 @@ app.post("/api/seed", async (req, res) => {
 
 const PORT = process.env.PORT || 5000;
 
-initDatabase()
-  .then(() => {
-    app.listen(PORT, () => {
-      console.log(`Freelync backend running on port ${PORT}`);
-    });
-  })
-  .catch((error) => {
-    console.error("Database initialization failed:", error);
-  });
+app.listen(PORT, async () => {
+  console.log(`Freelync backend running on port ${PORT}`);
+
+  try {
+    await initDatabase();
+    console.log("Database connected and tables created");
+  } catch (error) {
+    console.error("Database initialization failed:", error.message);
+  }
+});
