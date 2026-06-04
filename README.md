@@ -80,6 +80,3 @@ After this UI demo works, connect it with a backend:
 
 - Node.js + Express or NestJS backend
 - PostgreSQL for users, jobs, proposals, reviews, payments
-- MongoDB or Firebase for chat/messages/notifications
-- JWT authentication
-- Stripe/PayPal/JazzCash/Easypaisa payment integration depending on your target market
