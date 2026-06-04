@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "FreeWork Marketplace",
-    "slug": "freelance-marketplace-app",
+    "name": "Freelync",
+    "slug": "freelync",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

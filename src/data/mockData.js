@@ -52,7 +52,7 @@ export const initialJobs = [
     id: 'j1',
     clientId: 'u3',
     title: 'Logo Design Needed',
-    description: 'Need a clean modern logo for a mobile-first freelance marketplace. The logo should be simple, professional, and usable on app icons and splash screens.',
+    description: 'Need a clean modern logo for a mobile-first Freelync. The logo should be simple, professional, and usable on app icons and splash screens.',
     budget: 20,
     deadline: '3 Days',
     category: 'Design',

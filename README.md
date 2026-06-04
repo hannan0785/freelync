@@ -1,6 +1,6 @@
 # FreeWork Marketplace Mobile App
 
-This Expo React Native app was generated from the provided Markdown feature specification for a freelance marketplace mobile app.
+This Expo React Native app was generated from the provided Markdown feature specification for a Freelync mobile app.
 
 ## What is included
 

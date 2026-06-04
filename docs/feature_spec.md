@@ -1,4 +1,4 @@
-# Feature Specification: Freelance Marketplace Mobile App
+# Feature Specification: Freelync Mobile App
 
 **Version:** 1.0  
 **Date:** 2026-06-03  
